@@ -1,0 +1,6 @@
+/* sugaring-apeldoorn — локальні шрифти (SIL OFL 1.1, ліцензії поруч). Subset: Latin, Latin-ext (ë ï é), Cyrillic + UA (ґ є ї і), € № ’ «». Merriweather: opsz закріплено (roman 144, italic 96), лишились осі wght 300–900 + wdth 87–112. */
+@font-face{font-family:"Merriweather VF";src:url("Merriweather-VF.woff2") format("woff2");font-weight:300 900;font-stretch:87% 112%;font-style:normal;font-display:swap}
+@font-face{font-family:"Merriweather VF";src:url("Merriweather-Italic-VF.woff2") format("woff2");font-weight:300 900;font-stretch:87% 112%;font-style:italic;font-display:swap}
+@font-face{font-family:"Nunito Sans VF";src:url("NunitoSans-VF.woff2") format("woff2");font-weight:200 1000;font-stretch:75% 125%;font-style:normal;font-display:swap}
+@font-face{font-family:"Anonymous Pro";src:url("AnonymousPro-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Anonymous Pro";src:url("AnonymousPro-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
